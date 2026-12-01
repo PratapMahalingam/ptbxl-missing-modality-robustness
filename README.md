@@ -9,6 +9,25 @@ How does the benefit of multimodal prediction change when biomedical inputs beco
 - **Exploratory:** with 30% random masking during training (MCAR30), the same contrast is +0.0659 [+0.0589, +0.0730].
 - A missingness-only baseline reaches macro AUROC 0.612 without induced masking. This is an association; it does not identify the source of the missingness pattern.
 
+## Figures
+**Early fusion minus ECG-only macro AUROC across missingness rates (both training regimes)**
+
+![Early fusion minus ECG-only](figures/fig1_early_fusion_minus_ecg_only.png)
+
+**Macro AUROC versus random missingness rate**
+
+![AUROC versus missingness](figures/fig2_auroc_vs_missingness.png)
+
+**Calibration and Brier score versus missingness rate**
+
+![Calibration and Brier score versus missingness](figures/fig3_calibration_brier_vs_missingness.png)
+
+**Performance under the different missingness mechanisms at 50% missingness**
+
+![Missingness mechanisms at 50%](figures/fig4_mechanisms_at_50pct.png)
+
+Confidence intervals are preliminary (one test fold, 200 patient-level bootstrap resamples). See `REPORT.md` for details and limitations.
+
 ## Design in brief
 - Data: PTB-XL v1.0.3, 100 Hz records; 21,375 of 21,799 recordings eligible; five diagnostic superclasses (NORM, CD, MI, HYP, STTC).
 - Features: 132 hand-crafted ECG summary features per record; HistGradientBoosting per label; eight model configurations compared.
