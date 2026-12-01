@@ -1,0 +1,75 @@
+{
+  "args": {
+    "stage": "finish",
+    "data_dir": "ptb-xl-a-large-publicly-available-electrocardiography-dataset-1.0.3",
+    "out": "results_standard",
+    "work": "work_standard",
+    "cache": "feats.npz",
+    "max_records": null,
+    "n_boot": 200,
+    "n_seeds": 3,
+    "train_regime": "natural",
+    "test_fold": 10,
+    "val_fold": 9,
+    "budget": 120.0
+  },
+  "driver": "staged_main.py (reproduces rq2_missingness.main in resumable stages)",
+  "seed": 42,
+  "rates": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "hgb": {
+    "max_iter": 150,
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "l2_regularization": 1.0,
+    "early_stopping": false
+  },
+  "models": [
+    "ecg_only",
+    "demo_only",
+    "early_fusion",
+    "late_fusion",
+    "early_indicators",
+    "early_indicators_dropout",
+    "missingness_only",
+    "early_native_nan"
+  ],
+  "data_info": {
+    "height_observed_removed_total": 14,
+    "weight_observed_removed_total": 5,
+    "dropped_no_superclass_per_fold": {
+      "1": 37,
+      "2": 45,
+      "3": 43,
+      "4": 48,
+      "5": 41,
+      "6": 45,
+      "7": 42,
+      "8": 44,
+      "9": 38,
+      "10": 41
+    },
+    "records_total": 21799,
+    "records_kept": 21375,
+    "implausible_height_set_missing": 9,
+    "implausible_weight_set_missing": 3,
+    "bmi_implausible_pairs_set_missing": 2,
+    "age_300_collapsed_to_90": 284
+  },
+  "ptbxl_database_sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+  "n_train": 17073,
+  "n_val": 2145,
+  "n_test": 2157,
+  "versions": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "sklearn": "1.7.2"
+  }
+}

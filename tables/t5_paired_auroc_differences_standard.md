@@ -1,0 +1,32 @@
+| scenario | model A | model B | 95% CI (prelim.) |
+|---|---|---|---|
+| complete | early_fusion | ecg_only | [+0.0033, +0.0101] |
+| complete | late_fusion | ecg_only | [-0.0031, +0.0079] |
+| complete | early_indicators | early_fusion | [+0.0004, +0.0021] |
+| complete | early_indicators_dropout | early_indicators | [-0.0050, -0.0006] |
+| complete | early_indicators_dropout | early_fusion | [-0.0034, +0.0006] |
+| complete | early_indicators_dropout | ecg_only | [+0.0007, +0.0100] |
+| mar_0.5 | early_fusion | ecg_only | [-0.0568, -0.0368] |
+| mar_0.5 | late_fusion | ecg_only | [+0.0373, +0.0536] |
+| mar_0.5 | early_indicators | early_fusion | [+0.0046, +0.0082] |
+| mar_0.5 | early_indicators_dropout | early_indicators | [+0.0839, +0.1022] |
+| mar_0.5 | early_indicators_dropout | early_fusion | [+0.0903, +0.1093] |
+| mar_0.5 | early_indicators_dropout | ecg_only | [+0.0455, +0.0618] |
+| mcar_0.5 | early_fusion | ecg_only | [-0.0200, +0.0004] |
+| mcar_0.5 | late_fusion | ecg_only | [+0.0458, +0.0632] |
+| mcar_0.5 | early_indicators | early_fusion | [+0.0019, +0.0045] |
+| mcar_0.5 | early_indicators_dropout | early_indicators | [+0.0642, +0.0787] |
+| mcar_0.5 | early_indicators_dropout | early_fusion | [+0.0673, +0.0820] |
+| mcar_0.5 | early_indicators_dropout | ecg_only | [+0.0576, +0.0726] |
+| mnar_sim_0.5 | early_fusion | ecg_only | [-0.0789, -0.0577] |
+| mnar_sim_0.5 | late_fusion | ecg_only | [+0.0485, +0.0666] |
+| mnar_sim_0.5 | early_indicators | early_fusion | [+0.0055, +0.0084] |
+| mnar_sim_0.5 | early_indicators_dropout | early_indicators | [+0.1160, +0.1304] |
+| mnar_sim_0.5 | early_indicators_dropout | early_fusion | [+0.1231, +0.1374] |
+| mnar_sim_0.5 | early_indicators_dropout | ecg_only | [+0.0553, +0.0694] |
+| mnar_sim_neg_0.5 | early_fusion | ecg_only | [+0.0340, +0.0556] |
+| mnar_sim_neg_0.5 | late_fusion | ecg_only | [+0.0401, +0.0601] |
+| mnar_sim_neg_0.5 | early_indicators | early_fusion | [-0.0008, +0.0013] |
+| mnar_sim_neg_0.5 | early_indicators_dropout | early_indicators | [+0.0126, +0.0269] |
+| mnar_sim_neg_0.5 | early_indicators_dropout | early_fusion | [+0.0129, +0.0275] |
+| mnar_sim_neg_0.5 | early_indicators_dropout | ecg_only | [+0.0579, +0.0734] |
